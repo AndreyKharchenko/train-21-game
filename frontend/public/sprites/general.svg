@@ -1,0 +1,22 @@
+<svg width="0" height="0" class="hidden">
+    <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="diamond">
+        <g fill="#FF0000">
+            <polygon points="256,0 72.115,256 256,512 439.885,256"></polygon>
+        </g>
+    </symbol>
+    <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="question">
+        <path 
+            d="M12 19H12.01M8.21704 7.69689C8.75753 6.12753 10.2471 5 12 5C14.2091 5 16 6.79086 16 9C16 10.6565 14.9931 12.0778 13.558 12.6852C12.8172 12.9988 12.4468 13.1556 12.3172 13.2767C12.1629 13.4209 12.1336 13.4651 12.061 13.6634C12 13.8299 12 14.0866 12 14.6L12 16" 
+            stroke="currentColor" 
+            stroke-width="2" 
+            stroke-linecap="round" 
+            stroke-linejoin="round"
+        />
+    </symbol>
+    <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" id="plus">
+        <g fill="currentColor">
+            <path d="M 9 5 L 9 10 L 4 10 L 4 11 L 9 11 L 9 16 L 10 16 L 10 11 L 15 11 L 15 10 L 10 10 L 10 5 L 9 5 z " />
+        </g>
+
+    </symbol>
+</svg>

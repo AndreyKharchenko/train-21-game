@@ -1,0 +1,183 @@
+.root {
+    box-sizing: border-box;
+    position: relative;
+    width: 100px;
+    height: 140px;
+    border-radius: 16px;
+    background-color: #fff;
+    padding: 24px 12px;
+}
+
+.cardValue {
+    position: absolute;
+    color: #FF0000;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 12px;
+
+    &.top {
+        top: 12px;
+        left: 12px;
+    }
+
+    &.bottom {
+        bottom: 12px;
+        right: 12px;
+    }
+}
+
+.suitContainer {
+    height: 100%;
+
+    & .suitIcon {
+        width: 16px;
+        height: 16px;
+    }
+    
+    &.honour {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        & .suitIcon {
+            width: 48px;
+            height: 48px;
+        }
+    }
+
+    &.three {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &.four {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+
+        & > div {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+        }
+    }
+
+    &.fiveSix {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+
+        & > div {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+        }
+    }
+
+    &.seven {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+
+        & > div:first-child {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            & > div {
+                width: 100%;
+                display: flex;
+                justify-content: space-around;
+            }
+        }
+
+        & > div:last-child {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+        }
+    }
+
+    &.eight {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+
+        & > div {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            & > div {
+                width: 100%;
+                display: flex;
+                justify-content: space-around;
+            }
+        }
+    }
+
+    &.nine {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+
+        & > div {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        & > div:nth-child(2) {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            & > div {
+                width: 100%;
+                display: flex;
+                justify-content: space-around;
+            }
+        }
+    }
+
+    &.ten {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+
+        & > div {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            & > div {
+                width: 100%;
+                display: flex;
+                justify-content: space-around;
+
+                &:not(:first-child) {
+                    margin-top: -4px;
+                }
+            }
+        }
+    }
+
+    &.default {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

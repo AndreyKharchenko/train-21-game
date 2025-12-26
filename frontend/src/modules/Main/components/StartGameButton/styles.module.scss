@@ -1,0 +1,25 @@
+.root {
+    box-sizing: border-box;
+    width: 160px;
+    height: 160px;
+    background-color: #fff;
+    box-shadow: 15px 0 10px 0 rgba(0,0,0,0.2);
+    border: 0;
+
+    border-radius: 24px;
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+
+    &:active {
+        transform: scale(0.98);
+        transition: transform 0.15s ease-out;
+    }
+}
+
+.buttonText {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 18px;
+    text-transform: uppercase;
+}

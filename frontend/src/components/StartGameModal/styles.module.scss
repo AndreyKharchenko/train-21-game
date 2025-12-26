@@ -1,0 +1,58 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: calc(100% - 16px);
+	max-width: 600px;
+}
+
+.content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 200px;
+	gap: 16px;
+}
+
+.title {
+	text-align: center;
+}
+
+
+.textInput {
+    padding: 12px 8px 8px 8px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.submitBtn {
+    display: inline-block;	
+	box-sizing: border-box;
+	outline: none;
+	border: 1px solid #fff;
+	border-radius: 50px;
+	height: 46px;
+	line-height: 46px;
+	font-size: 14px;
+	font-weight: 600;
+	text-decoration: none;
+	color: #fff;
+	background-color: #009B77;
+	box-shadow: 0 4px 6px rgb(65 132 144 / 10%), 0 1px 3px rgb(0 0 0 / 8%);
+	cursor: pointer;
+	user-select: none;
+	appearance: none;
+	touch-action: manipulation;  
+	vertical-align: top;
+	transition: box-shadow 0.2s;
+
+	-webkit-tap-highlight-color: transparent;
+
+    &:active {
+        transform: scale(0.98);
+        transition: transform 0.15s ease-out;
+    }
+}

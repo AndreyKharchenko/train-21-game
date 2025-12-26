@@ -1,0 +1,56 @@
+.root {
+    height: 50%;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &.rival {
+        justify-content: flex-start;
+        gap: 24px;
+    }
+}
+
+.gamePlayerHeader {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+}
+
+.gamePlayerNameWrapper {
+    position: relative;
+}
+
+.gamePlayerBadge {
+    position: absolute;
+    top: -2px;
+    right: -12px;
+}
+
+.gamePlayerName {
+    font-size: 24px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.gamePlayerCardsWrapper {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.gamePlayerCards {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: scroll;
+}
+
+.gamePlayerCard {
+    flex-shrink: 0;
+}
+
+.passBtn {
+    width: fit-content;
+    margin: 0 auto;
+}

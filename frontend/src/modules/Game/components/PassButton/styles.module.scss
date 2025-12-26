@@ -1,0 +1,36 @@
+.root {
+    box-sizing: border-box;
+    height: 80px;
+    aspect-ratio: 1;
+    padding: 0;
+    border-radius: 999px;
+    background-color: #FF2400;
+    color: #fff;
+    text-transform: uppercase;
+    border: 0;
+    outline: 2px dashed #fff;
+    outline-offset: -8px;
+    box-shadow: 0 5px 15px 0 rgba(0,0,0,0.2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-size: 16px;
+    line-height: 14px;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+
+    &:active {
+        transform: scale(0.98);
+        transition: transform 0.15s ease-out;
+    }
+
+    &.disabled {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+}
