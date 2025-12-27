@@ -27,8 +27,6 @@ import { GamePlayerStateService } from "./core/services/GamePlayerStateService";
 
 const PORT = process.env.PORT || 5000;
 
-const CLIENT_URL = process.env.CLIENT_URL || "http://localhost:5173";
-
 const app: Application = express();
 app.use(cors());
 app.use(express.json());
@@ -37,7 +35,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, { 
   cors: {
-    origin: CLIENT_URL,
+    origin: true,
     methods: ["GET", "POST"],
   }
  });
